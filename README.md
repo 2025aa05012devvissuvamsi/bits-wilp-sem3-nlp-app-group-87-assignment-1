@@ -16,4 +16,4 @@ Building and evaluating Question Answering systems on **SQuAD v2.0**.
 | AKASH KUMAR JAIN | 2025ab05278 | Part B |
 
 ## Running
-Both notebooks run top to bottom on the BITS CSIS Virtual Lab or Google Colab. Part B installs and starts a private Ollama server automatically (see its Section 2).
+Both notebooks run top to bottom on the BITS CSIS Virtual Lab or Google Colab. Part B installs and starts a private Ollama server automatically.
