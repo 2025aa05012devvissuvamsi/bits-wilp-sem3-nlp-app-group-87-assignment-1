@@ -1,0 +1,31 @@
+# Assignment brief and submission instructions (kept locally, not in the repo)
+Assignment-1-PS21.pdf
+nlp-app.png
+
+# Submission archive
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Ollama / model files created when running Part B locally
+ollama_bin/
+ollama_models/
+ollama.log
+
+# Hugging Face cache (if pointed inside the project)
+.cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
